@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0346/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 楞伽經義疏
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X17/X17n0329.xml
+    old_id: X17n0329
+hash: sha256:7f8a6ad4554404188901cabb9ddac1feb038091622aeb5c4e4513cca2a9b679a

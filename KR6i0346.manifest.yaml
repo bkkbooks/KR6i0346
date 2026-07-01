@@ -1,0 +1,198 @@
+canonical_identifier: bkk:krp/KR6i0346/v1
+canonical_location: https://kanripo.org/bkk/KR6i0346/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 楞伽經義疏
+  identifiers:
+    alt_id:
+    - X17n0329
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X17/X17n0329.xml
+    old_id: X17n0329
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0346_000.yaml, hash: 'sha256:7f8a6ad4554404188901cabb9ddac1feb038091622aeb5c4e4513cca2a9b679a'}
+  - {seq: 2, filename: KR6i0346_002.yaml, hash: 'sha256:2e58e95737a8696839064d4ac620362bab5c7f1f94d60e7c7f96eb49442e40c3'}
+  - {seq: 3, filename: KR6i0346_003.yaml, hash: 'sha256:3c39ada9d02af7655b3de8f79f0698540aa5a71a611c3b6fd1cd929525836a62'}
+  - {seq: 4, filename: KR6i0346_004.yaml, hash: 'sha256:64c696997d6603637624b48398c74f4784848b492c740b76d17c78f72c02db81'}
+  - {seq: 5, filename: KR6i0346_005.yaml, hash: 'sha256:cb7bf4aefdb510f0e04bf6913e3d0b6fcb400c472befcf755a8c40952be04058'}
+  - {seq: 6, filename: KR6i0346_006.yaml, hash: 'sha256:8ed1e92c163449c0fff025efc52020ba5e9781d519782e7a670cbb9a2e5d04dc'}
+  - {seq: 7, filename: KR6i0346_007.yaml, hash: 'sha256:49e15f6d83c4433ee90fd2796291f67645598ac209dcc3790f130a048c0efa42'}
+  - {seq: 8, filename: KR6i0346_008.yaml, hash: 'sha256:2c9133c3d3a558f977d8bc277fd95aacdda1e7906471e4f5fb579686e1950655'}
+  - {seq: 9, filename: KR6i0346_009.yaml, hash: 'sha256:b25144bc62c5079987f63d0e49214c2220cf70e86c2d64b46813c8c99c601e6c'}
+  - {seq: 10, filename: KR6i0346_010.yaml, hash: 'sha256:03f30f9c0545318787fba33dec8b4e567ac5b1fb9a574c700cba881dad5197a1'}
+  markers:
+  - {seq: 2, role: markers, filename: assets/KR6i0346_002.markers.yaml, hash: 'sha256:34a712e0d388cfbeafaff3aa406787a76ccdc8c66a3a91f06fd542f56ac5a540'}
+  - {seq: 3, role: markers, filename: assets/KR6i0346_003.markers.yaml, hash: 'sha256:f69e482ffcda41660b67343d8a1585fcf24b9eb559795c464523f0146bb53903'}
+  - {seq: 4, role: markers, filename: assets/KR6i0346_004.markers.yaml, hash: 'sha256:2fa13860d4f081370c33863ed6a295121769581e699f00adf04da6b0dcb65484'}
+  - {seq: 5, role: markers, filename: assets/KR6i0346_005.markers.yaml, hash: 'sha256:3b25d085c12d607b4194d39bad2841fc94792d89517711732fc814015bc0b3fe'}
+  - {seq: 6, role: markers, filename: assets/KR6i0346_006.markers.yaml, hash: 'sha256:44bb2d922794247d97814d80328210abe684ff25d0d017d47592afe3cec3192b'}
+  - {seq: 7, role: markers, filename: assets/KR6i0346_007.markers.yaml, hash: 'sha256:09f44d0e4526c06ef8c7eec3a8f5a3a7d0fe15c17a8a2b06c59b5ba6ddba8dcc'}
+  - {seq: 8, role: markers, filename: assets/KR6i0346_008.markers.yaml, hash: 'sha256:85741090cbaf863814288469863706b3c4620998b096787c5dc5a6c7b060c734'}
+  - {seq: 9, role: markers, filename: assets/KR6i0346_009.markers.yaml, hash: 'sha256:808843df278de219d35e8c4c84933e5c0bcb970fa19c08053da8647c4ed5b94a'}
+  - {seq: 10, role: markers, filename: assets/KR6i0346_010.markers.yaml, hash: 'sha256:968b73ef181d32085304f61b6981e21bdfff7cd2383f6a6aa4fda28c842afac3'}
+table_of_contents:
+- ref:
+    seq: 2
+    marker_id: KR6i0346_X_1a-juan-start
+    span:
+    - body
+    - 0
+    - 17492
+  label: 楞伽阿䟦多羅寶經卷第一義疏上
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0346_X_1a-mulu-1
+    span:
+    - body
+    - 22
+    - 22
+  label: 一切佛語心品之一
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0346_X_1b-juan-start
+    span:
+    - body
+    - 0
+    - 14913
+  label: 楞伽阿䟦多羅寶經卷第一義疏中
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6i0346_X_1c-juan-start
+    span:
+    - body
+    - 0
+    - 17236
+  label: 楞伽阿䟦多羅寶經卷第一義疏下
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6i0346_X_2a-juan-start
+    span:
+    - body
+    - 0
+    - 15789
+  label: 楞伽阿䟦多羅寶經卷第二義疏上
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6i0346_X_2a-mulu-1
+    span:
+    - body
+    - 22
+    - 22
+  label: 一切佛語心品之二
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6i0346_X_2b-juan-start
+    span:
+    - body
+    - 0
+    - 18583
+  label: 楞伽阿䟦多羅寶經卷第二義疏下
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6i0346_X_3a-juan-start
+    span:
+    - body
+    - 0
+    - 13068
+  label: 楞伽阿䟦多羅寶經卷第三義疏上
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6i0346_X_3a-mulu-1
+    span:
+    - body
+    - 22
+    - 22
+  label: 一切佛語心品之三
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6i0346_X_3b-juan-start
+    span:
+    - body
+    - 0
+    - 13760
+  label: 楞伽阿䟦多羅寶經卷第三義疏下
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6i0346_X_4a-juan-start
+    span:
+    - body
+    - 0
+    - 16297
+  label: 楞伽阿䟦多羅寶經卷第四義疏上
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6i0346_X_4a-mulu-1
+    span:
+    - body
+    - 22
+    - 22
+  label: 一切佛語心品之四
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6i0346_X_4b-juan-start
+    span:
+    - body
+    - 0
+    - 20371
+  label: 楞伽阿䟦多羅寶經卷第四義疏下
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6i0346_X_4b-mulu-1
+    span:
+    - body
+    - 19840
+    - 19840
+  label: No. 329-A 閣筆後序
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6i0346_X_4b-mulu-2
+    span:
+    - body
+    - 20145
+    - 20145
+  label: No. 329-B 䟦語
+  type: mulu
+  level: 1
+hash: sha256:07a8306b1bc540b67207912795c07e028bfa86c820af7684d8314d4261e04e21
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
