@@ -8,7 +8,7 @@ body:
   hash: sha256:8222cb7ceb10ec6ee4a298889bf5dd81f8806ee4eef37339fc924c80624e2fff
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 楞伽阿䟦多羅寶經卷第一義疏上, id: KR6i0346_X_1a-juan-start, juan_n: 1a, jhead: 楞伽阿䟦多羅寶經卷第一義疏上}
-  - {type: 其他, offset: 22, content: 一切佛語心品之一, id: KR6i0346_X_1a-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 22, content: 一切佛語心品之一, id: KR6i0346_X_1a-mulu-1, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 16978, content: 楞伽阿䟦多羅寶經卷第一義疏上, id: KR6i0346_X_1a-juan-end, juan_n: 1a, jhead: 楞伽阿䟦多羅寶經卷第一義疏上}
 metadata:
   title: 楞伽經義疏
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X17/X17n0329.xml
     old_id: X17n0329
-hash: sha256:e1f7e88c01db02c7aba180ac4093a3aecd184fd1e78558c1dfcc6eb5b0c991fa
+hash: sha256:da01a1a929a7d98e9acaee5981557a294fe9eea71c25f10d09335eea620b3c3b

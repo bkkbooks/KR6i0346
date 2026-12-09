@@ -8,7 +8,7 @@ body:
   hash: sha256:9596f24f2782cc4d31731b66091a2b48cfba50f05734b720b8f4f92df4fb84a0
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 楞伽阿䟦多羅寶經卷第二義疏上, id: KR6i0346_X_2a-juan-start, juan_n: 2a, jhead: 楞伽阿䟦多羅寶經卷第二義疏上}
-  - {type: 其他, offset: 22, content: 一切佛語心品之二, id: KR6i0346_X_2a-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 22, content: 一切佛語心品之二, id: KR6i0346_X_2a-mulu-1, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 15789, content: 楞伽阿䟦多羅寶經卷第二義疏上, id: KR6i0346_X_2a-juan-end, juan_n: 2a, jhead: 楞伽阿䟦多羅寶經卷第二義疏上}
 metadata:
   title: 楞伽經義疏
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X17/X17n0329.xml
     old_id: X17n0329
-hash: sha256:b6951da08722017e943587fc042a0b739b0dfae071a3376b293cb2929610e446
+hash: sha256:23daf3ea90634f90850b855c5e1f16eba5b2194eac2e2e67153261b55881fd87

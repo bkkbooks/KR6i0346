@@ -9,8 +9,8 @@ body:
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 楞伽阿䟦多羅寶經卷第四義疏下, id: KR6i0346_X_4b-juan-start, juan_n: 4b, jhead: 楞伽阿䟦多羅寶經卷第四義疏下}
   - {type: 'cbeta:juan-end', offset: 19840, content: 楞伽阿䟦多羅寶經卷第四義疏下舉, id: KR6i0346_X_4b-juan-end, juan_n: 4b, jhead: 楞伽阿䟦多羅寶經卷第四義疏下舉}
-  - {type: 序, offset: 19840, content: No. 329-A 閣筆後序, id: KR6i0346_X_4b-mulu-1, level: '1'}
-  - {type: 序, offset: 20145, content: No. 329-B 䟦語, id: KR6i0346_X_4b-mulu-2, level: '1'}
+  - {type: 'cbeta:mulu', offset: 19840, content: No. 329-A 閣筆後序, id: KR6i0346_X_4b-mulu-1, level: '1', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 20145, content: No. 329-B 䟦語, id: KR6i0346_X_4b-mulu-2, level: '1', mulu_type: 序}
 metadata:
   title: 楞伽經義疏
   edition:
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X17/X17n0329.xml
     old_id: X17n0329
-hash: sha256:ba2447ed5d34742f69b70467aa0cc766bf9be9e11aca3cdb8d67f3e1ccba9c29
+hash: sha256:ccdc0266578f7d741d1439a4ba03e3c8a530a182b85e6fbf628fee403e86f096

@@ -8,7 +8,7 @@ body:
   hash: sha256:d393bec226312bbde58a4f49219a55ea75630f5b6dfd7bc1e858beeda0659d51
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 楞伽阿䟦多羅寶經卷第四義疏上, id: KR6i0346_X_4a-juan-start, juan_n: 4a, jhead: 楞伽阿䟦多羅寶經卷第四義疏上}
-  - {type: 其他, offset: 22, content: 一切佛語心品之四, id: KR6i0346_X_4a-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 22, content: 一切佛語心品之四, id: KR6i0346_X_4a-mulu-1, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 16297, content: 楞伽阿䟦多羅寶經卷第四義疏上, id: KR6i0346_X_4a-juan-end, juan_n: 4a, jhead: 楞伽阿䟦多羅寶經卷第四義疏上}
 metadata:
   title: 楞伽經義疏
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X17/X17n0329.xml
     old_id: X17n0329
-hash: sha256:46fc64eea486452e56006c8e74364fa6bc54caa37ac60bf107ef4ff08408aa29
+hash: sha256:908b5631b49a1a8c318846a65af1301bc9eca9b76cf78971fa11ad5b0b944ce0
